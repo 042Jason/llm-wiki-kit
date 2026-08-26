@@ -1,0 +1,28 @@
+# ── 안전망 ─────────────────────────────────────────────
+# 이 저장소를 보관소로 쓰다가 업무 자료가 실수로 올라가는 것을 막습니다.
+# vault-template/ 아래 뼈대 파일만 추적하고, 실제 지식은 추적하지 않습니다.
+
+# 실제 업무 자료가 쌓이는 곳
+/99_Temp/
+/10_Knowledge/
+/00_MOC/
+/90_Source_Index/
+/20_Raw/
+
+# 삭제 대상 확장자 (원본을 실수로 커밋하지 않도록)
+*.hwp
+*.hwpx
+*.pptx
+*.xlsx
+*.csv
+*.zip
+*.pdf
+
+# 도구 부산물
+.obsidian/
+.agents/
+.claude/
+.gemini/
+.DS_Store
+Thumbs.db
+desktop.ini
